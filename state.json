@@ -208,5 +208,8 @@
     "tag:github.com,2008:Repository/1269218058/server/v0.7.0",
     "tag:github.com,2008:Repository/1269218058/v0.7.0"
   ],
-  "nonbili/meron-lab": []
+  "nonbili/meron-lab": [
+    "tag:github.com,2008:Repository/1493486317/gnome/v0.7.0",
+    "tag:github.com,2008:Repository/1493486317/gnome/v0.7.1"
+  ]
 }
